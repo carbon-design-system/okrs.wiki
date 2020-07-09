@@ -15,6 +15,8 @@ Systematically scale design excellence
     1. KR: TBD (Aux Squad)
     1. KR: TBD (owner)
 1. O: (Aspirational) Enable consumption of community-generated assets that are built with Carbon
+    1. KR: TBD
+1. KR: TBD
 
 # Q3 System Squad
 
