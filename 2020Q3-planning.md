@@ -15,8 +15,9 @@ Systematically scale design excellence
     1. KR: TBD (Aux Squad)
     1. KR: TBD (owner)
 1. O: (Aspirational) Enable consumption of community-generated assets that are built with Carbon
-    1. KR: TBD
-1. KR: TBD
+    1. KR: TBD (owner)
+    1. KR: TBD (owner)
+    1. KR: TBD (owner)
 
 # Q3 System Squad
 
@@ -32,10 +33,25 @@ Systematically scale design excellence
    1. KR: Define our external maintainer model
    1. KR: Re-brand Carbon as being an open group for IBMers to contribute to and build up (Jan)
 1. O: Measure package adoption (who is using what version, and how)
+    1. KR: TBD (owner)
+    1. KR: TBD (owner)
+    1. KR: TBD (owner)
 1. O: Capture website user behavior
+    1. KR: TBD (owner)
+    1. KR: TBD (owner)
+    1. KR: TBD (owner)
 
 # Q3 Aux Squad
 
 1. O: Improve Plex availability and consumption
+    1. KR: TBD (owner)
+    1. KR: TBD (owner)
+    1. KR: TBD (owner)
 1. O: Expand Gatsby theme to support sites of arbitrary content and tone
+    1. KR: TBD (owner)
+    1. KR: TBD (owner)
+    1. KR: TBD (owner)
 1. O: Measure Gatsby theme adoption (who is using what version, and how)
+    1. KR: TBD (owner)
+    1. KR: TBD (owner)
+    1. KR: TBD (owner)
