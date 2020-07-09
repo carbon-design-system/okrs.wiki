@@ -43,15 +43,19 @@ Systematically scale design excellence
 
 # Q3 Aux Squad
 
-1. O: Improve Plex availability and consumption
-    1. KR: TBD (owner)
-    1. KR: TBD (owner)
-    1. KR: TBD (owner)
-1. O: Expand Gatsby theme to support sites of arbitrary content and tone
-    1. KR: TBD (owner)
-    1. KR: TBD (owner)
-    1. KR: TBD (owner)
-1. O: Measure Gatsby theme adoption (who is using what version, and how)
-    1. KR: TBD (owner)
-    1. KR: TBD (owner)
-    1. KR: TBD (owner)
+1. O: Improve Plex availability and consumption (Carbon O#1)
+    1. KR: Add Plex Korean stylesheets
+    1. KR: Utilize IBM cloud's CDN offering to host Plex
+    1. KR: (aspirational) add CI/CD to the Plex repo to version and deploy new releases to the CDN automatically
+1. O: Add authentication guidelines to the Gatsby theme (Carbon O#1, O#3)
+    1. Add guidance for site-wide authentication implementations with w3id
+    2. Add guidance for route-specific authentication strategies
+    3. (aspirational) design and implement a mechanism for indicating links to protected content
+1. O: Expand Gatsby theme to support sites of arbitrary content and tone (Carbon O#1)
+    1. KR: Introduce header-style navigation for sites with less content 
+    1. KR: Introduce a dark theme that can be enabled at build time
+    1. KR: (Aspirational) Support all four native Carbon themes at build time
+1. O: Measure Gatsby theme adoption and usage (Carbon O#2)
+    1. KR: Conduct a survey of the Gatsby theme slack channel
+    1. KR: Write a script to perform an audit of public and private GitHub
+    1. KR: (aspirational) add opt-in telemetry to the Gatsby theme
