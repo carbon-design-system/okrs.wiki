@@ -2,7 +2,7 @@ This wiki page will be short lived. We'll delete it after we move OKRs into GH i
 
 # Q3 Team
 
-1. Understand how Carbon is getting used among strategic IBM offering adoption opportunities
+1. Understand how Carbon is being used among strategic IBM offering adoption opportunities
    1. Get the list by DATE (Matt)
    1. Audit all of those offerings and Carbon usage (Name)
    1. Identify top 10 opportunities to increase efficiencies (Name)
@@ -23,26 +23,31 @@ This wiki page will be short lived. We'll delete it after we move OKRs into GH i
 
 # Q3 System Squad
 
-1. Improve the experience of using Carbon by preparing the next major release
+1. Improve the experience of using Carbon
+   1. Prepare the next major release (Name)
    1. 100% WCAG 2.1 AA compliance in [N%] of core components (D.A.)
-   1. [N%] of core components fully use the documentation templates (Jillian)
-   1. Establish regular communication through [N] blog posts to keep teams up to date
-   1. Provide migration material
-   1. Have [N] sponsor PALs teams to test the v11 release
+   1. [N%] of core components fully use the documentation templates (Name)
+   1. Establish regular communication through [N] blog posts to keep teams up to date (Name)
+   1. Provide migration material... (Name)
+   1. Have [N] sponsor PALs teams to test the v11 release (Name)
 1. Establish a community model for teams working with Carbon at IBM
    1. Set up a recurring "Carbon for IBM" call that includes every PAL team at IBM (Josh)
    1. Ship a community component index for teams to sharing work between BUs (Anna)
-   1. Define our external maintainer model (name)
+   1. Define our external maintainer model (Name)
    1. Re-brand Carbon as being an open group for IBMers to contribute to and build up (Jan)
    1. [N] community components fully use the documentation templates (Name)
-1. Increase parity between design guidance and code
+   1. Establish data viz as a cross-product local system with committed maintainers (Jean)
+   1. Attend [N] community team meetings (e.g. PALs) and play back to core team (more outbound) (Name)
+   1. TBD
+   1. TBD
+   1. TBD
+1. Increase "connectedness" between core team design guidance and code
    1. Audit all core components for consistency (design intent, kit, code, docs) by DATE (Name)
-   1. TBD
-   1. TBD
+   1. Define where parity is needed and not needed (e.g. in defintion of done) (Name)
+   1. Identify [N] contribution opportunities (a path) that could benefit from increased design/code parity (Name)
    1. TBD
    1. TBD
 1. Quantify where and how Carbon assets are being used
-   1. TBD
    1. TBD
    1. TBD
    1. TBD
