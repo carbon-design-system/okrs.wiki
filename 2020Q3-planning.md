@@ -1,9 +1,5 @@
 This wiki page will be short lived. We'll delete it after we move OKRs into GH issues that we track in this repo.
 
-# 2020 Team Mission
-
-Systematically scale design excellence
-
 # Q3 Team
 
 1. Understand how Carbon is getting used among strategic IBM offering adoption opportunities
@@ -11,7 +7,7 @@ Systematically scale design excellence
    1. Audit all of those offerings and Carbon usage (Name)
    1. Identify top 10 opportunities to increase efficiencies (Name)
    1. Identify top 10 opportunities to increase brand cohesion (Name)
-   1. Publish [X] case studies to showcase exemplary Carbon use (Jan)
+   1. Publish [N] case studies to showcase exemplary Carbon use (Jan)
 1. Put measures in place so Q4 OKRs can be more data-driven
    1. Quantify where and how Carbon assets are being used (System Squad)
    1. Quantify where and how the Carbon Gatsby Theme is being used (Aux Squad)
@@ -19,7 +15,7 @@ Systematically scale design excellence
    1. Conduct an Outcome Driven Innovation survey to quantify user needs (Matt)
    1. Start monthly pulse survey to gather feedback on team operations and morale (Alison)
 1. (Aspirational) Enable consumption of community-generated assets that are built with Carbon
-   1. TBD
+   1. Establish a community model for teams working with Carbon at IBM (System Squad)
    1. TBD
    1. TBD
    1. TBD
@@ -28,11 +24,11 @@ Systematically scale design excellence
 # Q3 System Squad
 
 1. Improve the experience of using Carbon by preparing the next major release
-   1. 100% WCAG 2.1 AA compliance in [X%] of core components (D.A.)
-   1. [X%] of core components fully use the documentation templates (Jillian)
-   1. Establish regular communication through [3] blog posts to keep teams up to date
+   1. 100% WCAG 2.1 AA compliance in [N%] of core components (D.A.)
+   1. [N%] of core components fully use the documentation templates (Jillian)
+   1. Establish regular communication through [N] blog posts to keep teams up to date
    1. Provide migration material
-   1. Have [3] sponsor PALs teams to test the v11 release
+   1. Have [N] sponsor PALs teams to test the v11 release
 1. Establish a community model for teams working with Carbon at IBM
    1. Set up a recurring "Carbon for IBM" call that includes every PAL team at IBM (Josh)
    1. Ship a community component index for teams to sharing work between BUs (Anna)
@@ -41,7 +37,16 @@ Systematically scale design excellence
    1. [N] community components fully use the documentation templates (Name)
 1. Increase parity between design guidance and code
    1. Audit all core components for consistency (design intent, kit, code, docs) by DATE (Name)
+   1. TBD
+   1. TBD
+   1. TBD
+   1. TBD
 1. Quantify where and how Carbon assets are being used
+   1. TBD
+   1. TBD
+   1. TBD
+   1. TBD
+   1. TBD
 
 # Q3 Aux Squad
 
